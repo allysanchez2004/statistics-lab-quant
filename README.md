@@ -1,4 +1,4 @@
-# Mini Fitness Planner (React + Vite)
+# Statistics
 
 A simple fitness planner that runs fully in the browser and stores data in **localStorage**.
 
